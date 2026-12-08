@@ -1,0 +1,8 @@
+void gotoxy(int lig, int col) { 
+	/* méthode générique
+	Utilisation des codes d'échappement ANSI pour l'affichage dans la console
+	Point en haut à gauche de la console : coordonnees (1,1)
+	*/
+    
+    printf("\033[%d;%df", lig, col);
+}
