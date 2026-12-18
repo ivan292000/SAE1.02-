@@ -67,26 +67,27 @@ t_tab100 tab ;
 // }
 
 
-// void trie(t_tab100 tab){
-//         int temp = 0;
-//     for ( int i = 0 ; i < NOUV_TAILLE -1 ; i++){
-//         int min = tab[i+1];
-//         int indice = i+1;
-//         for(int j = i+1 ; j < NOUV_TAILLE ; j++){
-//             if(tab[j] < min){
-//                 min = tab[j];
-//                 indice = j ;
-//             }
-//         }
+void trie(t_tab100 tab){
+        int temp = 0;
+    for ( int i = 0 ; i < NOUV_TAILLE -1 ; i++){
+        int min = tab[i];
+        int indice = i;
+        for(int j = i+1 ; j < NOUV_TAILLE ; j++){
+            if(tab[j] < min){
+                min = tab[j];
+                indice = j ;
+            }
+        }
 
-//     temp = tab[i +1];
-//     tab[i+1] = tab[indice];
-//     tab[indice] = temp ; 
+    temp = tab[i ];
+    tab[i] = tab[indice];
+    tab[indice] = temp ; 
 
 
-//     }
+    }
 
-// }
+}
+
 
 
 
